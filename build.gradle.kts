@@ -10,15 +10,10 @@ repositories {
 }
 
 dependencies {
-    // logging
     implementation("io.github.oshai:kotlin-logging-jvm:7.0.3")
-    implementation("ch.qos.logback:logback-classic:1.5.18")
-
-    // javalin - http client
-    implementation("io.javalin:javalin:7.2.2")
-    testImplementation("io.javalin:javalin-testtools:7.2.2")
-
-    // test dependencies
+    implementation("io.javalin:javalin-bundle:7.2.2")
+    implementation("com.sksamuel.hoplite:hoplite-core:3.0.0.RC3")
+    implementation("com.sksamuel.hoplite:hoplite-yaml:3.0.0.RC3")
     testImplementation(kotlin("test"))
 }
 
