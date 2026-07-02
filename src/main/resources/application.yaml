@@ -1,2 +1,6 @@
 proxy:
   port: 7070
+  paths:
+    - /
+    - /api/**
+    - /auth/**
