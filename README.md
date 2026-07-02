@@ -40,3 +40,7 @@ To ensure system health and understand traffic behavior, expose an internal metr
 * **Concurrency & Thread Safety:** Does the implementation safely manage shared states (e.g., round-robin counters, rate-limit buckets, telemetry counters) across multiple concurrent request routines?
 * **Header Handling:** Correct preservation, modification, and appending of HTTP headers (such as `Host`, `X-Forwarded-For`, and `X-Forwarded-Proto`).
 * **Performance Impact of Monitoring:** Are metrics gathered asynchronously or using lock-free primitives (e.g., atomics) so telemetry collection doesn't significantly bottleneck the hot path of proxy traffic?
+
+## Stack
+* **Javalin** as the HTTP server/client framework.
+* **Hoplite Kotlin** as configuration management. 
